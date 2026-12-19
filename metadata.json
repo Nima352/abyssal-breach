@@ -1,0 +1,6 @@
+{
+  "name": "ABYSSAL BREACH",
+  "description": "A procedural pixel-art 2D submarine crisis and optional saboteur game featuring real-time room flooding, raycasted blackout lighting, procedural crew IK animation, sonar combat, and sea monsters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
